@@ -17,7 +17,7 @@ window.BIRTHDAY_CONFIG = {
   // Informasi penerima & pengirim
   recipientName: "Bunga Adhelia Putri",
   senderName: "Rahasia",
-  dateLabel: "",
+  dateLabel: " Desember 2026",
   envelopeHint: "Ketuk segel untuk membuka surat",
   badgeText: "Special Delivery",
 
