@@ -167,9 +167,8 @@
       els.envelopeStage.classList.remove("is-entering");
       els.letterStage.classList.add("is-visible");
       els.letterStage.setAttribute("aria-hidden", "false");
-      // Gallery disembunyikan sesuai permintaan
-      // els.galleryStage.classList.add("is-visible");
-      // els.galleryStage.setAttribute("aria-hidden", "false");
+      els.galleryStage.classList.add("is-visible");
+      els.galleryStage.setAttribute("aria-hidden", "false");
       els.body.classList.remove("is-locked");
 
       window.scrollTo(0, 0);
@@ -177,6 +176,7 @@
       requestAnimationFrame(() => {
         els.stationeryCard.classList.add("is-revealed");
         revealParagraphs();
+        setupScrollReveal();
         confetti.burst(130);
       });
     }, 1450);
